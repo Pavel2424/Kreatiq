@@ -11,6 +11,7 @@ const SCROLL_THRESHOLDS = {
     BACK_TO_TOP: 300
 };
 
+
 // Utility: Debounce function for performance
 function debounce(func, wait) {
     let timeout;
@@ -247,6 +248,7 @@ function initMobileMenu() {
     window.addEventListener('resize', checkScreenSize);
     checkScreenSize();
 }
+
 
 // Initialize EmailJS
 // WARNING: API keys should be kept secure on the backend, not exposed in client-side code

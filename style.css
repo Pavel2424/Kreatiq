@@ -183,6 +183,19 @@ body {
     color: var(--secondary-color);
 }
 
+/* Logo image styling */
+.logo-image {
+    height: 40px; /* match navbar height minus padding */
+    max-width: 150px;
+    display: block;
+    object-fit: contain;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+
 .nav-menu {
     display: flex;
     list-style: none;
@@ -220,6 +233,7 @@ body {
 .nav-toggle:focus {
     opacity: 0.8;
 }
+
 
 /* Hero Section */
 .hero {
